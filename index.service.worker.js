@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796757675|6138920';
+const CACHE_VERSION = '1796761738|7132640';
 /** @type {string} */
 const CACHE_PREFIX = '3BLD-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
